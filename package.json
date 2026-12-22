@@ -30,6 +30,17 @@
     "electron": "^45.8.2",
     "electron-builder": "^26.18.0"
   },
+  "overrides": {
+    "tar": "8.0.2",
+    "plist": "5.0.1",
+    "app-builder-lib": {
+      "semver": "7.8.6",
+      "minimatch": "11.0.21"
+    },
+    "@electron/universal": {
+      "minimatch": "11.0.21"
+    }
+  },
   "build": {
     "appId": "com.iphealth.desktop",
     "productName": "IPHealth",
