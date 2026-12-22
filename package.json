@@ -27,8 +27,8 @@
     "js-yaml": "^4.1.0"
   },
   "devDependencies": {
-    "electron": "^32.3.3",
-    "electron-builder": "^25.1.8"
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
   },
   "build": {
     "appId": "com.iphealth.desktop",
